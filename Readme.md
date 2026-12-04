@@ -129,6 +129,10 @@ Chain ID: `421614` · RPC: `https://sepolia-rollup.arbitrum.io/rpc` · [Explorer
 - `Treasury` — Routes protocol fees by configurable BPS splits (default 50% insurance / 30% ops / 20% agent rewards)
 - `RobinhoodScoreMirror` — Read-only score mirror on Robinhood Chain for institutional lenders
 
+## License
+
+MIT. See [LICENSE](LICENSE) for the full text.
+
 ## Local development
 
 ```bash
